@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Xavier Lagrange">
+  <defs>
+    <radialGradient id="glow" cx="82%" cy="8%" r="75%">
+      <stop offset="0%" stop-color="#c6a15b" stop-opacity=".28"/>
+      <stop offset="55%" stop-color="#c6a15b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a9853f"/>
+      <stop offset="48%" stop-color="#e8d5a8"/>
+      <stop offset="100%" stop-color="#c6a15b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050914"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="#c6a15b" stroke-opacity=".45"/>
+  <rect x="48" y="48" width="1104" height="534" fill="none" stroke="#c6a15b" stroke-opacity=".18"/>
+  <circle cx="600" cy="252" r="142" fill="none" stroke="#c6a15b" stroke-opacity=".5"/>
+  <circle cx="600" cy="252" r="112" fill="none" stroke="#c6a15b" stroke-opacity=".25"/>
+  <text x="600" y="292" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="112" font-weight="600" letter-spacing="4" fill="#f2ecdf">XL</text>
+  <line x1="520" y1="330" x2="680" y2="330" stroke="url(#gold)" stroke-width="1.5"/>
+  <rect x="593" y="344" width="14" height="14" transform="rotate(45 600 351)" fill="#c6a15b"/>
+  <text x="600" y="452" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="64" letter-spacing="2" fill="#f2ecdf">Xavier Lagrange</text>
+  <text x="600" y="508" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" letter-spacing="7" fill="#c6a15b">EXECUTIVE EDUCATION · B2B · PARIS</text>
+</svg>

@@ -10,8 +10,8 @@
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Xavier Lagrange — Executive Education & Développement B2B">
 <meta property="og:description" content="20+ ans à construire et piloter des activités de formation professionnelle. HEC Executive Education, EFREI Paris, Clubhouse France.">
-<meta property="og:image" content="photo-xavier.jpg">
 <meta property="og:locale" content="fr_FR">
+<meta property="og:image" content="xl-monogram.svg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23060b18'/%3E%3Ctext x='32' y='43' font-family='Georgia' font-size='27' fill='%23c6a15b' text-anchor='middle'%3EXL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -237,6 +237,89 @@ footer{padding:42px 0 50px;color:var(--muted-2);font-size:.92rem;border-top:1px 
   .card,.job-card{box-shadow:none;break-inside:avoid}
   .reveal{opacity:1;transform:none}
 }
+
+/* ===== Direction luxe, fond bleu nuit ===== */
+body{background:#050914}
+.atmosphere{background:
+  radial-gradient(1100px 560px at 90% -10%,rgba(198,161,91,.17),transparent 62%),
+  radial-gradient(900px 620px at -15% 18%,rgba(24,48,96,.55),transparent 62%),
+  radial-gradient(1000px 700px at 55% 118%,rgba(198,161,91,.09),transparent 62%),
+  linear-gradient(180deg,#08101f 0%,#050914 42%,#04070f 100%)}
+.hero{padding:clamp(56px,8vw,104px) 0 clamp(52px,7vw,84px);position:relative}
+.hero::before{content:"XL";position:absolute;right:-.08em;top:.02em;font-family:var(--serif);font-size:clamp(12rem,30vw,26rem);line-height:1;color:transparent;-webkit-text-stroke:1px rgba(198,161,91,.10);pointer-events:none;user-select:none}
+.hero-grid{position:relative}
+h1{font-size:clamp(3.4rem,7.2vw,6rem);letter-spacing:.01em}
+h1 .gold{background:linear-gradient(100deg,#a9853f,#e8d5a8 45%,#c6a15b 70%,#f4e7c3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.role{letter-spacing:.14em;text-transform:uppercase;font-size:clamp(.82rem,1.4vw,.98rem);line-height:1.7}
+.lead{font-size:clamp(1rem,1.5vw,1.1rem)}
+.btn{border-radius:0;letter-spacing:.14em;text-transform:uppercase;font-size:.82rem;padding:16px 30px}
+.card,.job-card,.contact{border-radius:4px}
+.card h3,.job h3{letter-spacing:.01em}
+.sec-head{margin-bottom:clamp(34px,5vw,56px)}
+h2{font-size:clamp(2.2rem,4.6vw,3.4rem)}
+section.block{padding:clamp(64px,9vw,110px) 0}
+.trust-in span{font-size:clamp(.95rem,2vw,1.22rem)}
+.hero-visual{justify-self:end;width:min(460px,100%);position:relative}
+.monogram-card{border:1px solid var(--line);background:linear-gradient(160deg,rgba(198,161,91,.10),rgba(255,255,255,.015) 42%,rgba(0,0,0,.22));padding:clamp(24px,4vw,42px);position:relative;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.monogram-card::before{content:"";position:absolute;inset:12px;border:1px solid rgba(198,161,91,.22);pointer-events:none}
+.monogram-card::after{content:"";position:absolute;right:-16px;bottom:-16px;width:110px;height:110px;border-right:1px solid var(--gold);border-bottom:1px solid var(--gold);pointer-events:none}
+.ring-text{width:100%;height:auto;display:block}
+.ring{fill:none;stroke:rgba(198,161,91,.45);stroke-width:1}
+.ring-inner{stroke:rgba(198,161,91,.25)}
+.ring-label{fill:var(--gold);font-family:var(--sans);font-size:12.5px;font-weight:600;letter-spacing:4.5px}
+.monogram{fill:var(--ivory);font-family:var(--serif);font-size:104px;font-weight:600;letter-spacing:2px}
+.gold-line{stroke:var(--gold);stroke-width:1}
+.diamond{fill:var(--gold)}
+.visual-caption{text-align:center;margin-top:10px;position:relative}
+.visual-caption b{font-family:var(--serif);font-size:1.55rem;font-weight:600;color:var(--gold-2);display:block;line-height:1.25}
+.visual-caption span{color:var(--muted);font-size:.93rem;display:block;margin-top:6px;line-height:1.6}
+.stats{margin-top:6px}
+.stat b{font-size:clamp(1.8rem,3vw,2.2rem)}
+.quote p{font-size:clamp(1.7rem,3.6vw,2.6rem)}
+.contact{border-radius:4px;padding:clamp(36px,6vw,64px)}
+.coord{border-radius:2px}
+.lang-toggle{flex:none}
+.topbar-in{gap:14px}
+.brand{min-width:0}
+.brand b{white-space:nowrap}
+img,svg{max-width:100%}
+/* ===== Responsive renforcé ===== */
+@media (max-width:1100px){
+  nav.main{gap:20px}
+  .hero-grid{gap:44px}
+}
+@media (max-width:900px){
+  .hero-visual{justify-self:center;width:min(460px,100%)}
+  .hero::before{font-size:15rem;opacity:.7}
+}
+@media (max-width:760px){
+  .wrap{padding:0 20px}
+  .topbar-in{height:66px}
+  nav.main{top:66px}
+  .brand-mark{width:40px;height:40px}
+  .brand b{font-size:1.12rem}
+  .lang-toggle button{padding:6px 11px}
+  h1{font-size:clamp(3rem,15vw,4.2rem)}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center;text-align:center}
+  .stats{grid-template-columns:1fr 1fr;row-gap:8px}
+  .stat{padding:16px 10px}
+  .monogram-card{padding:22px 18px 28px}
+  .monogram-card::after{right:-8px;bottom:-8px;width:72px;height:72px}
+  .card{padding:28px 24px}
+  .job-top{flex-direction:column;align-items:flex-start}
+  .period{white-space:normal}
+  .contact-cta .btn{flex:1 1 100%;justify-content:center;text-align:center}
+  .foot-in{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:420px){
+  .brand b{display:none}
+  .eyebrow{letter-spacing:2px;font-size:.7rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat b{font-size:1.7rem}
+  .timeline{padding-left:26px}
+  .job::before{left:-25px;width:13px;height:13px}
+  .job-card{padding:24px 20px}
+}
 </style>
 </head>
 <body>
@@ -293,13 +376,21 @@ footer{padding:42px 0 50px;color:var(--muted-2);font-size:.92rem;border-top:1px 
           <div class="stat"><b>15<em>k</em></b><span data-en="LinkedIn followers, HR leaders and executives">abonnés LinkedIn, DRH et dirigeants</span></div>
         </div>
       </div>
-      <div class="hero-photo">
-        <div class="frame">
-          <img src="photo-xavier.jpg" alt="Portrait de Xavier Lagrange" width="800" height="1000" fetchpriority="high">
-        </div>
-        <div class="badge">
-          <b data-en="Building what lasts">Construire ce qui dure</b>
-          <span data-en="Offers, teams and partnerships designed for the long term.">Des offres, des équipes et des partenariats pensés pour le long terme.</span>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="monogram-card">
+          <svg class="ring-text" viewBox="0 0 320 320" role="img" aria-label="XL">
+            <defs><path id="circlePath" d="M160,160 m-126,0 a126,126 0 1,1 252,0 a126,126 0 1,1 -252,0"/></defs>
+            <circle cx="160" cy="160" r="148" class="ring ring-outer"/>
+            <circle cx="160" cy="160" r="104" class="ring ring-inner"/>
+            <text class="ring-label"><textPath href="#circlePath">EXECUTIVE EDUCATION · DÉVELOPPEMENT B2B · PARIS · DEPUIS 2011 · </textPath></text>
+            <text x="160" y="178" text-anchor="middle" class="monogram">XL</text>
+            <line x1="108" y1="202" x2="212" y2="202" class="gold-line"/>
+            <rect x="155" y="217" width="10" height="10" transform="rotate(45 160 222)" class="diamond"/>
+          </svg>
+          <div class="visual-caption">
+            <b data-en="Building what lasts">Construire ce qui dure</b>
+            <span data-en="Offers, teams and partnerships designed for the long term.">Des offres, des équipes et des partenariats pensés pour le long terme.</span>
+          </div>
         </div>
       </div>
     </div>
