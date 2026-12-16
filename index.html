@@ -1,713 +1,568 @@
 <!DOCTYPE html>
-
-<html lang='fr'>
-
-<head>
-
-<meta charset='UTF-8'>
-
-<meta name='viewport' content='width=device-width, initial-scale=1.0'>
-
-<title>Xavier Lagrange | Executive Education</title>
-
-<link href='https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap' rel='stylesheet'>
-
-<style>
-
-  * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Orbitron', sans-serif; }
-
-  body { background-color: #0a0d1c; color: #e6e6f0; line-height: 1.6; overflow-x: hidden; }
-
-  header, nav, section, footer { padding: 1rem; }
-
-  header { background-image: url('photo-xavier.jpg'); background-size: cover; background-position: center; height: 300px; display: flex; align-items: center; justify-content: center; text-align: center; color: white; }
-
-  nav { display: flex; flex-wrap: wrap; justify-content: center; background-color: #121630; box-shadow: 0 0 10px rgba(0,0,255,0.3); }
-
-  nav a { position: relative; color: #66ccff; text-decoration: none; margin: 0 1rem; font-weight: 600; transition: color 0.3s; overflow: hidden; }
-
-  nav a::after { content: ''; position: absolute; left: 0; bottom: -5px; width: 100%; height: 2px; background: #66ccff; transform: scaleX(0); transform-origin: right; transition: transform 0.3s ease-out; }
-
-  nav a:hover::after { transform: scaleX(1); transform-origin: left; }
-
-  nav a:hover { color: #00ccff; }
-
-  .container { max-width: 1000px; margin: auto; padding: 1rem; }
-
-  section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; display: none; }
-
-  section.active { display: block; opacity: 1; transform: translateY(0); }
-
-  .card { background-color: #1b1f35; border-radius: 0.75rem; box-shadow: 0 0 15px rgba(0,255,255,0.2); padding: 1.5rem; margin-bottom: 1.5rem; border: 1px solid #1a2a6c; transition: transform 0.3s, box-shadow 0.3s; }
-
-  .card:hover { transform: scale(1.02); box-shadow: 0 0 25px rgba(0,255,255,0.4); }
-
-  .email-button { display: inline-block; margin: 0.5rem; padding: 0.75rem 1.5rem; background: linear-gradient(135deg, #1a2a6c, #66ccff); color: white; font-weight: bold; border-radius: 0.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; box-shadow: 0 0 10px rgba(0,255,255,0.3); }
-
-  .email-button:hover { transform: scale(1.05); box-shadow: 0 0 20px rgba(0,255,255,0.6); background: linear-gradient(135deg, #66ccff, #1a2a6c); }
-
-  footer { text-align: center; padding: 2rem 1rem; background-color: #0a0d1c; color: #66ccff; margin-top: 2rem; border-top: 1px solid #1a2a6c; font-size: 0.9rem; }
-
-  @media (max-width: 768px) { nav a { margin: 0.5rem; } }
-
-  #stars { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background: black; }
-
-  .star { position: absolute; width: 2px; height: 2px; background: white; border-radius: 50%; animation: twinkle 2s infinite ease-in-out; }
-
-  @keyframes twinkle { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
-
-</style>
-
-</head>
-
-<body>
-
-<div id='stars'></div>
-
-<main class="container">
-
-<!DOCTYPE html>
-
 <html lang="fr">
-
 <head>
-
-  <meta charset="UTF-8" />
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-  <title>Xavier Lagrange | Executive Education</title>
-
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&display=swap" rel="stylesheet">
-
-  <style>
-
-    * {
-
-      box-sizing: border-box;
-
-      font-family: 'Orbitron', sans-serif;
-
-      margin: 0;
-
-      padding: 0;
-
-    }
-
-    body {
-
-      background-color: #0a0d1c;
-
-      color: #e6e6f0;
-
-      line-height: 1.6;
-
-    }
-
-    header {
-
-      background-image: url('photo-xavier.jpg');
-
-      background-size: cover;
-
-      background-position: center;
-
-      background-repeat: no-repeat;
-
-      height: 300px;
-
-      display: flex;
-
-      flex-direction: column;
-
-      justify-content: flex-start;
-
-      align-items: center;
-
-      padding: 2rem;
-
-      color: #ffffff;
-
-      position: relative;
-
-      text-align: center;
-
-    }
-
-    header div {
-
-      background-color: rgba(0, 0, 0, 0.6);
-
-      padding: 0.5rem 1.5rem;
-
-      border-radius: 0.5rem;
-
-    }
-
-    header h1 {
-
-      font-size: 1.3rem;
-
-      margin-bottom: 0.3rem;
-
-    }
-
-    header p {
-
-      font-size: 0.8rem;
-
-      margin: 0.2rem 0;
-
-    }
-
-    nav {
-
-      display: flex;
-
-      flex-wrap: wrap;
-
-      justify-content: center;
-
-      background-color: #121630;
-
-      padding: 1rem;
-
-      box-shadow: 0 0 10px rgba(0,0,255,0.3);
-
-    }
-
-    nav a {
-
-      color: #66ccff;
-
-      text-decoration: none;
-
-      margin: 0 1rem;
-
-      font-weight: 600;
-
-      transition: color 0.3s;
-
-      font-size: 0.95rem;
-
-    }
-
-    nav a:hover {
-
-      color: #00ccff;
-
-    }
-
-    .container {
-
-      max-width: 1000px;
-
-      margin: 2rem auto;
-
-      padding: 0 1rem;
-
-    }
-
-    section {
-
-      opacity: 0;
-
-      transform: translateY(20px);
-
-      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
-
-      display: none;
-
-    }
-
-    section.active {
-
-      display: block;
-
-      opacity: 1;
-
-      transform: translateY(0);
-
-    }
-
-    .card {
-
-      background-color: #1b1f35;
-
-      border-radius: 0.75rem;
-
-      box-shadow: 0 0 15px rgba(0,0,255,0.15);
-
-      padding: 1.5rem;
-
-      margin-bottom: 1.5rem;
-
-      border: 1px solid #1a2a6c;
-
-    }
-
-    h2 {
-
-      margin-bottom: 1rem;
-
-      font-size: 1.3rem;
-
-      color: #66ccff;
-
-    }
-
-    form {
-
-      display: flex;
-
-      flex-direction: column;
-
-    }
-
-    form input, form textarea {
-
-      margin-bottom: 1rem;
-
-      padding: 0.75rem;
-
-      border-radius: 0.5rem;
-
-      border: 1px solid #1a2a6c;
-
-      background-color: #101426;
-
-      color: #e6e6f0;
-
-    }
-
-    form button {
-
-      background-color: #1a2a6c;
-
-      color: #ffffff;
-
-      padding: 0.75rem;
-
-      border: none;
-
-      border-radius: 0.5rem;
-
-      font-weight: 600;
-
-      cursor: pointer;
-
-      transition: background 0.3s;
-
-    }
-
-    form button:hover {
-
-      background-color: #66ccff;
-
-      color: #000;
-
-    }
-
-    footer {
-
-      text-align: center;
-
-      padding: 2rem 1rem;
-
-      background-color: #0a0d1c;
-
-      color: #66ccff;
-
-      margin-top: 2rem;
-
-      border-top: 1px solid #1a2a6c;
-
-      font-size: 0.9rem;
-
-    }
-
-    ul li {
-
-      margin-bottom: 0.5rem;
-
-      font-size: 0.95rem;
-
-    }
-
-    a {
-
-      color: #66ccff;
-
-    }
-
-  </style>
-
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xavier Lagrange — Directeur de l'Academy | Executive Education & Santé mentale au travail</title>
+<meta name="description" content="Xavier Lagrange, Directeur des Relations Entreprises et de l'Academy de Clubhouse France. Plus de 20 ans en formation professionnelle, Executive Education, développement B2B et santé mentale au travail. HEC Executive Education, EFREI Paris, Qualiopi.">
+<meta name="author" content="Xavier Lagrange">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Xavier Lagrange — Executive Education & Santé mentale au travail">
+<meta property="og:description" content="Directeur de l'Academy de Clubhouse France. 20+ ans de formation professionnelle, développement B2B et pilotage d'activités.">
+<meta property="og:image" content="photo-xavier.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1f3a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='%23ffffff' text-anchor='middle'%3EXL%3C/text%3E%3Ccircle cx='50' cy='14' r='6' fill='%23f97316'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Xavier Lagrange",
+  "jobTitle": "Directeur des Relations Entreprises et de l'Academy",
+  "worksFor": { "@type": "Organization", "name": "Clubhouse France", "url": "https://www.clubhousefrance.org/" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Paris", "addressCountry": "FR" },
+  "email": "mailto:xav.lagrange@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/lagrangexavier/",
+    "https://x.com/LAGRANGE_Xavier",
+    "https://www.youtube.com/channel/UCTy6u1CMd-d_trtSAN1Lccw"
+  ],
+  "knowsAbout": ["Executive Education", "Formation professionnelle", "Santé mentale au travail", "Risques psychosociaux", "Développement B2B", "Qualiopi", "Transformation digitale", "Leadership"]
+}
+</script>
+<style>
+:root{
+  --navy:#0b1f3a; --navy-2:#122c52; --ink:#16233a; --muted:#5b6b82;
+  --orange:#f97316; --orange-dark:#ea580c; --yellow:#facc15;
+  --bg:#f7f8fa; --card:#ffffff; --line:#e3e8f0;
+  --radius:20px; --shadow:0 20px 50px rgba(11,31,58,.12);
+  --font:"Trebuchet MS","Segoe UI",Calibri,system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;z-index:100;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* Header */
+.topbar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;color:var(--navy);letter-spacing:.2px}
+.brand-mark{width:42px;height:42px;border-radius:12px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:.95rem;position:relative;flex:none}
+.brand-mark::after{content:"";position:absolute;top:-3px;right:-3px;width:11px;height:11px;border-radius:50%;background:var(--orange);border:2px solid #fff}
+.brand small{display:block;font-weight:400;color:var(--muted);font-size:.74rem;letter-spacing:.4px;text-transform:uppercase}
+nav.main{display:flex;gap:28px;align-items:center}
+nav.main a{text-decoration:none;color:var(--muted);font-weight:600;font-size:.95rem;transition:color .2s}
+nav.main a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:.97rem;transition:transform .2s,box-shadow .2s,background .2s;border:2px solid transparent;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-primary{background:var(--orange);color:#fff;box-shadow:0 12px 28px rgba(249,115,22,.35)}
+.btn-primary:hover{background:var(--orange-dark)}
+.btn-navy{background:var(--navy);color:#fff;box-shadow:0 12px 28px rgba(11,31,58,.28)}
+.btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--navy)}
+.btn-sm{padding:10px 20px;font-size:.9rem}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:3px;background:var(--navy);border-radius:3px;margin:5px 0;transition:.3s}
+
+/* Hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(249,115,22,.16),transparent 60%),radial-gradient(700px 420px at -10% 10%,rgba(250,204,21,.18),transparent 55%),linear-gradient(180deg,#fff, var(--bg));padding:76px 0 64px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:.82rem;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:var(--navy)}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--orange);flex:none}
+h1{font-size:clamp(2.5rem,5.4vw,4rem);line-height:1.08;color:var(--navy);letter-spacing:-.5px;margin:22px 0 8px}
+h1 .accent{color:var(--orange)}
+.role{font-size:clamp(1.1rem,2.2vw,1.4rem);font-weight:700;color:var(--navy-2);margin-bottom:18px}
+.lead{font-size:1.08rem;color:var(--muted);max-width:36rem;margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:36px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 14px;text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--navy);line-height:1.1}
+.stat b em{font-style:normal;color:var(--orange)}
+.stat span{font-size:.78rem;color:var(--muted);line-height:1.35;display:block;margin-top:4px}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:28px;box-shadow:var(--shadow)}
+.hero-photo::before{content:"";position:absolute;inset:22px -22px -22px 22px;border-radius:28px;background:linear-gradient(135deg,var(--yellow),var(--orange));z-index:-1;opacity:.9}
+.badge{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;box-shadow:var(--shadow);padding:14px 18px;max-width:250px}
+.badge b{color:var(--navy);display:block;font-size:.98rem;line-height:1.35}
+.badge span{color:var(--muted);font-size:.85rem}
+
+/* Trust strip */
+.trust{padding:26px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.trust-in{display:flex;flex-wrap:wrap;justify-content:center;gap:14px 44px;align-items:center;color:var(--muted);font-weight:700;letter-spacing:.4px;font-size:.95rem;text-align:center}
+.trust-in span{display:flex;align-items:center;gap:10px}
+.trust-in i{width:7px;height:7px;border-radius:50%;background:var(--orange);flex:none}
+
+/* Sections */
+section.block{padding:84px 0}
+.sec-head{max-width:44rem;margin-bottom:44px}
+.sec-head .kicker{color:var(--orange-dark);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.8rem;margin-bottom:10px}
+h2{font-size:clamp(1.8rem,3.4vw,2.5rem);color:var(--navy);line-height:1.15;letter-spacing:-.3px;margin-bottom:14px}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .ico{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;font-size:1.45rem;margin-bottom:18px;background:linear-gradient(135deg,#fff4e8,#ffe8d1)}
+.card h3{color:var(--navy);font-size:1.18rem;margin-bottom:10px;line-height:1.35}
+.card p{color:var(--muted);font-size:.98rem}
+.tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.tag{background:#eef2f8;color:var(--navy-2);border-radius:999px;padding:6px 14px;font-size:.85rem;font-weight:600}
+.tag.hot{background:#fff1e6;color:var(--orange-dark)}
+
+/* Timeline */
+.timeline{position:relative;margin-left:10px;padding-left:38px}
+.timeline::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--orange),var(--yellow),var(--navy))}
+.job{position:relative;padding-bottom:38px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-38px;top:8px;width:17px;height:17px;border-radius:50%;background:#fff;border:4px solid var(--orange);z-index:1}
+.job.current::before{background:var(--orange);box-shadow:0 0 0 6px rgba(249,115,22,.18)}
+.job-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;transition:box-shadow .25s,transform .25s}
+.job-card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.job-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-bottom:6px}
+.job h3{color:var(--navy);font-size:1.22rem;line-height:1.35}
+.job .org{color:var(--orange-dark);font-weight:700}
+.period{flex:none;background:#eef2f8;color:var(--navy);font-weight:700;font-size:.85rem;border-radius:999px;padding:5px 14px}
+.period.now{background:var(--navy);color:#fff}
+.job ul{list-style:none;margin-top:12px;display:grid;gap:8px}
+.job li{color:var(--muted);padding-left:24px;position:relative;font-size:.98rem}
+.job li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--yellow);transform:rotate(45deg)}
+.job li b{color:var(--ink)}
+
+/* Alliance */
+.alliance{background:linear-gradient(135deg,var(--navy),var(--navy-2));border-radius:32px;padding:52px;color:#fff;position:relative;overflow:hidden}
+.alliance::after{content:"";position:absolute;right:-90px;top:-90px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(249,115,22,.5),transparent 65%)}
+.alliance h2{color:#fff}
+.alliance .kicker{color:var(--yellow);font-weight:700;text-transform:uppercase;letter-spacing:1.4px;font-size:.8rem;margin-bottom:10px}
+.alliance p{color:#c7d3e6;max-width:42rem;position:relative;z-index:1}
+.levers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px;position:relative;z-index:1}
+.lever{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:22px}
+.lever b{display:block;font-size:1.12rem;margin-bottom:6px}
+.lever span{color:#c7d3e6;font-size:.92rem;line-height:1.5;display:block}
+.lever .num{color:var(--yellow);font-weight:700;font-size:.85rem;letter-spacing:1px}
+
+/* Lists */
+.check-list{list-style:none;display:grid;gap:12px;margin-top:6px}
+.check-list li{padding-left:32px;position:relative;color:var(--muted)}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#fff1e6;color:var(--orange-dark);font-weight:700;display:grid;place-items:center;font-size:.8rem}
+.check-list b{color:var(--ink)}
+
+/* Contact */
+.contact{background:var(--navy);color:#fff;border-radius:32px;padding:56px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#c7d3e6;margin-bottom:26px;max-width:30rem}
+.contact-cta{display:flex;flex-wrap:wrap;gap:14px}
+.contact .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.4)}
+.contact .btn-ghost:hover{border-color:#fff}
+.coords{display:grid;gap:14px}
+.coord{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:16px 20px}
+.coord span{display:block;font-size:.76rem;text-transform:uppercase;letter-spacing:1.2px;color:var(--yellow);font-weight:700;margin-bottom:3px}
+.coord a{color:#fff;text-decoration:none;font-weight:600;word-break:break-word}
+.coord a:hover{text-decoration:underline}
+
+footer{padding:38px 0 46px;color:var(--muted);font-size:.92rem}
+.foot-in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+.foot-in nav{display:flex;gap:22px}
+.foot-in a{text-decoration:none;font-weight:600}
+.foot-in a:hover{color:var(--navy)}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .reveal{opacity:1;transform:none;transition:none}
+  *{transition:none!important}
+}
+@media (max-width:960px){
+  .hero-grid{grid-template-columns:1fr;gap:44px}
+  .hero-photo{max-width:440px}
+  .grid-3{grid-template-columns:1fr 1fr}
+  .levers{grid-template-columns:1fr 1fr}
+  .contact{grid-template-columns:1fr;padding:40px 30px}
+  .alliance{padding:40px 30px}
+}
+@media (max-width:720px){
+  nav.main{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;padding:18px 24px 24px;gap:16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  nav.main.open{display:flex}
+  .burger{display:block}
+  .topbar .btn{display:none}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  section.block{padding:60px 0}
+  .hero{padding:52px 0 48px}
+  .badge{left:14px}
+  .timeline{padding-left:30px;margin-left:4px}
+  .job::before{left:-30px}
+  .levers{grid-template-columns:1fr}
+}
+@media print{
+  .topbar,.hero-cta,.contact-cta,.burger{display:none!important}
+  body{background:#fff}
+  section.block{padding:36px 0}
+  .card,.job-card{box-shadow:none;break-inside:avoid}
+  .reveal{opacity:1;transform:none}
+}
+</style>
 </head>
-
 <body>
+<a class="skip" href="#contenu">Aller au contenu</a>
 
-  <header>
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="#accueil" aria-label="Xavier Lagrange, retour en haut">
+      <span class="brand-mark">XL</span>
+      <span>Xavier Lagrange<small>Executive Education</small></span>
+    </a>
+    <nav class="main" id="menu" aria-label="Navigation principale">
+      <a href="#profil">Profil</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Expérience</a>
+      <a href="#formations">Formations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-primary btn-sm" href="https://urls.fr/GpztjD" target="_blank" rel="noopener">Prendre rendez-vous</a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
 
-    <div>
+<main id="contenu">
 
-      <h1>Xavier Lagrange</h1>
-
-      <p>Expert Formation Pro | Développement B2B | Pilotage d’activités</p>
-
+  <!-- HERO -->
+  <div class="hero" id="accueil">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i> Paris · Formation professionnelle · B2B</span>
+        <h1>Xavier <span class="accent">Lagrange</span></h1>
+        <p class="role">Directeur des Relations Entreprises et de l'Academy — Clubhouse France</p>
+        <p class="lead">Plus de 20 ans à construire des activités de formation qui comptent : Executive Education à HEC, formation continue à l'EFREI Paris, et aujourd'hui la santé mentale au travail au service des entreprises et de leurs collaborateurs.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="CV_xavier_lagrange.pdf" download>Télécharger mon CV (PDF)</a>
+          <a class="btn btn-navy" href="https://urls.fr/GpztjD" target="_blank" rel="noopener">Prendre rendez-vous</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/lagrangexavier/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>20<em>+</em></b><span>années en formation professionnelle</span></div>
+          <div class="stat"><b>38</b><span>programmes créés à l'EFREI Paris</span></div>
+          <div class="stat"><b>15</b><span>programmes au catalogue de l'Academy</span></div>
+          <div class="stat"><b>15<em>k</em></b><span>abonnés LinkedIn, DRH et dirigeants</span></div>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="photo-xavier.jpg" alt="Portrait de Xavier Lagrange" width="800" height="1000" fetchpriority="high">
+        <div class="badge">
+          <b>Santé mentale au travail</b>
+          <span>Former, recruter, s'engager, valoriser : l'offre Alliance Entreprises 360°.</span>
+        </div>
+      </div>
     </div>
-
-  </header>
-
-
-
-  <nav>
-
-    <a href="#" onclick="showTab('accueil')">Accueil</a>
-
-    <a href="#" onclick="showTab('experiences')">Expériences</a>
-
-    <a href="#" onclick="showTab('formations')">Formations</a>
-
-    <a href="#" onclick="showTab('outils')">Outils</a>
-
-    <a href="#" onclick="showTab('contact')">Me contacter</a>
-
-  </nav>
-
-
-
-  <main class="container">
-
-    <section id="accueil" class="active">
-
-      <div class="card">
-
-        <h2>Résumé</h2>
-
-        <p>Fort d’une expérience de plus de 20 ans dans la formation professionnelle, je suis motivé à relever de nouveaux défis dans le pilotage d’activité et le développement BtoB, en mobilisant mon réseau, mon expertise managériale et ma connaissance du secteur de l'éducation. J'ai à coeur d'accompagner les experts désireux d'acquérir de nouvelles connaissances ou désireux de changer de métier. J'aide les organisations dans le plan de développement des compétences de leurs collaborateurs et leurs projets de transformations structurants. Passionné d' #ExecEd #DigitalTransformation #Innovation #Strategy #Branding #Curation #Socialselling & #Marketing, j'ai également un goût prononcé pour le business development et les partenariats et une vraie appétence pour le digital.</p>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Compétences</h2>
-
-        <ul>
-
-          <li>Agilité dans le changement</li>
-
-          <li>Accompagnement managérial</li>
-
-          <li>Sens de l'initiative</li>
-
-          <li>Intelligence relationnelle</li>
-
-          <li>Sens de l'organisation</li>
-
-          <li>Esprit d’analyse</li>
-
-          <li>Synthèse d’informations complexes</li>
-
-          <li>Esprit critique</li>
-
-          <li>Créativité / innovation</li>
-
-          <li>Gestion de projet</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Coordonnées</h2>
-
-        <p>Permis B</p>
-
-        <p>Téléphone : 06 34 05 94 00</p>
-
-        <p>Email : <a href="mailto:xav.lagrange@gmail.com">xav.lagrange@gmail.com</a></p>
-
-        <p>Adresse : 5 rue de Nantes, 75019 Paris</p>
-
-        <p>LinkedIn : <a href="https://www.linkedin.com/in/lagrangexavier/" target="_blank">linkedin.com/in/lagrangexavier</a></p>
-
-        <p>X : <a href="https://x.com/LAGRANGE_Xavier" target="_blank">x.com/LAGRANGE_Xavier</a></p>
-
-        <p>YouTube : <a href="https://www.youtube.com/channel/UCTy6u1CMd-d_trtSAN1Lccw" target="_blank">Chaîne YouTube</a></p>
-
-      </div>
-
-    </section>
-
-
-
-    <section id="experiences">
-
-      <div class="card">
-
-        <h2>Directeur des Relations Entreprises et de l'Academy – CLUBHOUSE FRANCE (Juin 2026 – aujourd’hui)</h2>
-
-        <ul>
-
-          <li>Restructuration de l’offre de formation en santé mentale</li>
-
-          <li>Création du Business Plan de l’activité</li>
-
-          <li>Refonte du SMQ et de la base documentaire</li>
-
-          <li>Conception de process, processus et dashboards</li>
-
-          <li>Relance de l’activité et développement commercial (intra entreprise)</li>
-
-          <li>Création d’une offre entreprise 360° (formation, insertion pro, marque employeur, mécénat) et développement des partenariats</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Responsable Executive Education – EFREI Paris (août 2021 – Juin 2026)</h2>
-
-        <ul>
-
-          <li>Élaboration et création d’une offre de formation continue</li>
-
-          <li>Création du système de management de la qualité (SMQ)</li>
-
-          <li>Conception de process, processus et dashboards</li>
-
-          <li>Intégration des CRM Salesforce et Hubspot</li>
-
-          <li>Création d’un site web et catalogue de 38 programmes</li>
-
-          <li>Développement commercial et partenariats</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Responsable Commercial – Haute École de Joaillerie (mai – août 2021)</h2>
-
-        <ul>
-
-          <li>Management d’une équipe de 3 personnes</li>
-
-          <li>Stratégie de développement commercial sur toute l’offre</li>
-
-          <li>Réorganisation des programmes et audit ISO 9001</li>
-
-          <li>Développement de partenariats et gestion grands comptes</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Head of Open Enrolment Programs – HEC Executive Education (2017 – 2021)</h2>
-
-        <ul>
-
-          <li>Directeur d’une équipe pluridisciplinaire de 6 personnes (Business Development, Sales, Delivery & Loyalty)</li>
-
-          <li>Responsable des P&L et de la gestion globale de l’ensemble des programmes certifiants</li>
-
-          <li>Elaboration de la stratégie, structuration du plan de développement (opportunités de croissance intra et inter, fidélisation des Grands Comptes) Conception et déploiement d'une offre BtoB</li>
-
-          <li>Collaboration étroite avec les Directeurs académiques : identification des tendances dans la création de l’offre de formations</li>
-
-          <li>Représentation de l’Institution lors de l'ensemble des événements de prospection de clients et lors de workshops d’animation du réseau</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Business Developer & Project Officer – HEC Executive Education (2015 – 2017)</h2>
-
-        <ul>
-
-          <li>Management de 4 personnes</li>
-
-          <li>Développement commercial multi-gammes de formations</li>
-
-          <li>Élaboration et déploiement de la stratégie commerciale KAM (up & crossselling, identification de nouveaux marchés et prospection de nouveaux clients)</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Project Officer & Program Manager – HEC Executive Education (2011 – 2015)</h2>
-
-        <ul>
-
-          <li>Gestion de programmes et d’une équipe de 2 personnes</li>
-
-          <li>MOA/AMOA sur projets digitaux (plateforme, paiement en ligne)</li>
-
-          <li>Implémentation du CRM Microsoft Dynamics</li>
-
-        </ul>
-
-      </div>
-
-    </section>
-
-
-
-    <section id="formations">
-
-      <div class="card">
-
-        <h2>Formation continue</h2>
-
-        <ul>
-
-          <li>Enregistrer une formation au RNCP/RS (Centre Inffo)</li>
-
-          <li>Accélérer sa croissance avec les Grands Comptes (HEC)</li>
-
-          <li>Améliorer ses performances de Manager Entraîneur (HEC)</li>
-
-          <li>Compétences coach : Coaching professionnel (HEC)</li>
-
-          <li>Négociation et argumentation (HEC)</li>
-
-          <li>Influence transversale (HEC)</li>
-
-          <li>Auditeur ISO</li>
-
-        </ul>
-
-      </div>
-
-      <div class="card">
-
-        <h2>Formation initiale</h2>
-
-        <ul>
-
-          <li>BTS Assistant de gestion PME/PMI</li>
-
-          <li>Baccalauréat STT option comptabilité/gestion</li>
-
-        </ul>
-
-      </div>
-
-    </section>
-
-
-
-    <section id="outils">
-
-      <div class="card">
-
-        <h2>Outils maîtrisés</h2>
-
-        <ul>
-
-          <li>Pack Office</li>
-
-          <li>Access</li>
-
-          <li>Acrobat Pro</li>
-
-          <li>Ciel</li>
-
-          <li>Sage</li>
-
-          <li>SAP(SD, HR, BO)</li>
-
-          <li>LMS : Dokeos, 360Learning</li>
-
-          <li>CRM : Dynamics, Salesforce, Hubspot</li>
-
-          <li>Réseaux sociaux – social selling</li>
-
-          <li>IA : chatgpt, copilot</li>
-
-        </ul>
-
-      </div>
-
-    </section>
-
-
-
-    
-
-<section id="contact">
-
-  <div class="card" style="text-align: center;">
-
-    <h2>Me contacter</h2>
-
-    <a href="mailto:xav.lagrange@gmail.com?subject=Contact%20depuis%20le%20site%20web%20de%20Xavier" class="email-button">Envoyer un email</a>
-
-    <a href="CV_xavier_lagrange.pdf" class="email-button" download>Téléchargez le CV complet</a>
-
   </div>
 
-</section>
+  <div class="trust">
+    <div class="wrap trust-in">
+      <span><i></i>HEC Executive Education</span>
+      <span><i></i>EFREI Paris</span>
+      <span><i></i>Clubhouse France</span>
+      <span><i></i>Certification Qualiopi</span>
+      <span><i></i>Haute École de Joaillerie</span>
+    </div>
+  </div>
 
+  <!-- PROFIL -->
+  <section class="block" id="profil">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Profil</p>
+        <h2>Un développeur d'activités de formation, pas seulement un gestionnaire de programmes</h2>
+        <p>Mon métier : transformer une expertise en offre lisible, vendable et mesurable. Stratégie, offre, qualité, commercial, partenariats. J'ai piloté des P&amp;L, créé des catalogues, structuré des systèmes qualité et développé des grands comptes, dans des environnements aussi différents qu'une grande école de management, une école d'ingénieurs et une association d'intérêt général.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🎯</div>
+          <h3>Construire l'offre</h3>
+          <p>Identifier les besoins des entreprises, concevoir des programmes certifiants et les positionner sur un marché concurrentiel, avec une tarification claire et assumée.</p>
+          <div class="tags"><span class="tag hot">Ingénierie pédagogique</span><span class="tag">Catalogue</span><span class="tag">Pricing</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>Développer le B2B</h3>
+          <p>Prospection, grands comptes, partenariats et fidélisation. Un réseau construit en 20 ans auprès des directions RH, formation et générales.</p>
+          <div class="tags"><span class="tag hot">Grands comptes</span><span class="tag">Partenariats</span><span class="tag">Social selling</span></div>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>Piloter avec rigueur</h3>
+          <p>Business plan, dashboards, CRM, système de management de la qualité et conformité Qualiopi. Des décisions appuyées sur des données, pas sur des impressions.</p>
+          <div class="tags"><span class="tag hot">P&amp;L</span><span class="tag">SMQ</span><span class="tag">CRM</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
 
+  <!-- EXPERTISE -->
+  <section class="block" id="expertise" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Expertise</p>
+        <h2>Six terrains, une même exigence : l'impact mesurable</h2>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal"><div class="ico" aria-hidden="true">🧠</div><h3>Santé mentale au travail</h3><p>Risques psychosociaux, prévention du burnout, détresse psychologique, rétablissement et réinsertion professionnelle.</p></article>
+        <article class="card reveal"><div class="ico" aria-hidden="true">🎓</div><h3>Executive Education</h3><p>Programmes certifiants inter et intra-entreprises, open enrolment, plans de développement des compétences.</p></article>
+        <article class="card reveal"><div class="ico" aria-hidden="true">📈</div><h3>Stratégie et business development</h3><p>Positionnement, croissance, fidélisation grands comptes, up et cross-selling, nouveaux marchés.</p></article>
+        <article class="card reveal"><div class="ico" aria-hidden="true">👥</div><h3>Leadership et management</h3><p>Équipes pluridisciplinaires jusqu'à 6 personnes : business development, vente, delivery et fidélisation.</p></article>
+        <article class="card reveal"><div class="ico" aria-hidden="true">💻</div><h3>Transformation digitale et IA</h3><p>Plateformes, paiement en ligne, CRM, LMS, data et usages concrets de l'IA dans la formation.</p></article>
+        <article class="card reveal"><div class="ico" aria-hidden="true">✅</div><h3>Qualité et certification</h3><p>Qualiopi, audit ISO, enregistrement RNCP/RS, refonte documentaire et processus.</p></article>
+      </div>
+    </div>
+  </section>
 
-  </main>
+  <!-- EXPERIENCE -->
+  <section class="block" id="experience" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Expérience</p>
+        <h2>Un parcours construit dans des institutions de référence</h2>
+      </div>
+      <div class="timeline">
 
+        <article class="job current reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Directeur des Relations Entreprises et de l'Academy<br><span class="org">Clubhouse France</span></h3>
+              <span class="period now">Juin 2026 — aujourd'hui</span>
+            </div>
+            <ul>
+              <li><b>Restructuration de l'offre de formation</b> en santé mentale au travail, certifiée Qualiopi</li>
+              <li>Création du <b>business plan</b> de l'activité et relance du développement commercial intra-entreprise</li>
+              <li>Refonte du <b>système de management de la qualité</b> et de la base documentaire</li>
+              <li>Conception de process, processus et dashboards de pilotage</li>
+              <li>Création de l'offre <b>Alliance Entreprises 360°</b> et développement des partenariats</li>
+              <li>Membre du <b>comité de direction</b> de l'association</li>
+            </ul>
+          </div>
+        </article>
 
+        <article class="job reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Responsable Executive Education<br><span class="org">EFREI Paris</span></h3>
+              <span class="period">Août 2021 — juin 2026</span>
+            </div>
+            <ul>
+              <li>Création d'une <b>offre de formation continue</b> et de son système de management de la qualité</li>
+              <li>Création d'un site web et d'un <b>catalogue de 38 programmes</b></li>
+              <li>Intégration des CRM <b>Salesforce et HubSpot</b>, process et dashboards</li>
+              <li>Développement commercial et partenariats entreprises</li>
+            </ul>
+          </div>
+        </article>
 
-  <footer>
+        <article class="job reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Responsable Commercial<br><span class="org">Haute École de Joaillerie</span></h3>
+              <span class="period">Mai — août 2021</span>
+            </div>
+            <ul>
+              <li>Management d'une équipe de 3 personnes</li>
+              <li>Stratégie de développement commercial sur l'ensemble de l'offre</li>
+              <li>Réorganisation des programmes et audit ISO 9001</li>
+              <li>Partenariats et gestion grands comptes</li>
+            </ul>
+          </div>
+        </article>
 
-    &copy; 2025 Xavier Lagrange | Site personnel
+        <article class="job reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Head of Open Enrolment Programs<br><span class="org">HEC Executive Education</span></h3>
+              <span class="period">2017 — 2021</span>
+            </div>
+            <ul>
+              <li>Direction d'une équipe pluridisciplinaire de <b>6 personnes</b> : business development, vente, delivery et fidélisation</li>
+              <li>Responsabilité des <b>P&amp;L</b> de l'ensemble des programmes certifiants</li>
+              <li>Stratégie et plan de développement : croissance intra et inter, fidélisation des grands comptes, offre B2B</li>
+              <li>Travail avec les directeurs académiques sur les tendances et la création de l'offre</li>
+              <li>Représentation de l'institution aux événements de prospection et workshops du réseau</li>
+            </ul>
+          </div>
+        </article>
 
-  </footer>
+        <article class="job reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Business Developer &amp; Project Officer<br><span class="org">HEC Executive Education</span></h3>
+              <span class="period">2015 — 2017</span>
+            </div>
+            <ul>
+              <li>Management de 4 personnes</li>
+              <li>Développement commercial multi-gammes de formations</li>
+              <li>Stratégie commerciale grands comptes : up et cross-selling, nouveaux marchés, prospection</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="job reveal">
+          <div class="job-card">
+            <div class="job-top">
+              <h3>Project Officer &amp; Program Manager<br><span class="org">HEC Executive Education</span></h3>
+              <span class="period">2011 — 2015</span>
+            </div>
+            <ul>
+              <li>Gestion de programmes et d'une équipe de 2 personnes</li>
+              <li>MOA/AMOA sur des projets digitaux : plateforme, paiement en ligne</li>
+              <li>Implémentation du CRM Microsoft Dynamics</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ALLIANCE -->
+  <section class="block" style="padding-top:0">
+    <div class="wrap">
+      <div class="alliance reveal">
+        <p class="kicker">Projet actuel</p>
+        <h2>Alliance Entreprises 360°</h2>
+        <p>Une offre partenariale qui relie formation, recrutement inclusif, engagement des collaborateurs et valorisation de la marque employeur. Adossée à l'expertise de Clubhouse France dans le rétablissement et le retour à l'emploi des personnes vivant avec des difficultés psychologiques.</p>
+        <div class="levers">
+          <div class="lever"><span class="num">01</span><b>Former</b><span>Sensibiliser et outiller managers, RH et équipes face à la santé mentale au travail.</span></div>
+          <div class="lever"><span class="num">02</span><b>Recruter</b><span>Ouvrir l'entreprise à des parcours de rétablissement et de réinsertion professionnelle.</span></div>
+          <div class="lever"><span class="num">03</span><b>S'engager</b><span>Mobiliser les collaborateurs autour d'actions concrètes et mesurables.</span></div>
+          <div class="lever"><span class="num">04</span><b>Valoriser</b><span>Faire de l'engagement un atout de marque employeur, preuves à l'appui.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMATIONS & OUTILS -->
+  <section class="block" id="formations" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="kicker">Formations et outils</p>
+        <h2>Se former en continu, comme ceux que j'accompagne</h2>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <h3>Formation continue</h3>
+          <ul class="check-list">
+            <li><b>Enregistrer une formation au RNCP/RS</b> — Centre Inffo</li>
+            <li><b>Accélérer sa croissance avec les grands comptes</b> — HEC</li>
+            <li><b>Manager entraîneur</b> — HEC</li>
+            <li><b>Compétences coach</b>, coaching professionnel — HEC</li>
+            <li><b>Négociation et argumentation</b> — HEC</li>
+            <li><b>Influence transversale</b> — HEC</li>
+            <li><b>Auditeur ISO</b></li>
+          </ul>
+          <h3 style="margin-top:26px">Formation initiale</h3>
+          <ul class="check-list">
+            <li>BTS Assistant de gestion PME/PMI</li>
+            <li>Baccalauréat STT, option comptabilité et gestion</li>
+          </ul>
+        </article>
+        <article class="card reveal">
+          <h3>Outils maîtrisés</h3>
+          <div class="tags" style="margin-top:6px">
+            <span class="tag hot">Salesforce</span><span class="tag hot">HubSpot</span><span class="tag hot">Microsoft Dynamics</span>
+            <span class="tag">360Learning</span><span class="tag">Dokeos</span><span class="tag">Pack Office</span>
+            <span class="tag">Acrobat Pro</span><span class="tag">SAP (SD, HR, BO)</span><span class="tag">Sage</span>
+            <span class="tag">Ciel</span><span class="tag">Access</span><span class="tag">Social selling</span>
+            <span class="tag">IA générative</span>
+          </div>
+          <h3 style="margin-top:26px">Compétences transverses</h3>
+          <div class="tags" style="margin-top:6px">
+            <span class="tag">Agilité dans le changement</span><span class="tag">Accompagnement managérial</span>
+            <span class="tag">Intelligence relationnelle</span><span class="tag">Esprit d'analyse</span>
+            <span class="tag">Synthèse d'informations complexes</span><span class="tag">Esprit critique</span>
+            <span class="tag">Créativité et innovation</span><span class="tag">Gestion de projet</span>
+            <span class="tag">Sens de l'organisation</span><span class="tag">Sens de l'initiative</span>
+          </div>
+          <h3 style="margin-top:26px">Langues</h3>
+          <p>Français, langue de travail principale. Anglais professionnel.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="block" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="contact reveal">
+        <div>
+          <h2>Parlons de votre prochain défi formation</h2>
+          <p>Santé mentale au travail, offre de formation à construire, développement B2B ou partenariat : un échange de 30 minutes suffit souvent à y voir clair.</p>
+          <div class="contact-cta">
+            <a class="btn btn-primary" href="https://urls.fr/GpztjD" target="_blank" rel="noopener">Prendre rendez-vous</a>
+            <a class="btn btn-ghost" href="CV_xavier_lagrange.pdf" download>Télécharger le CV complet</a>
+            <a class="btn btn-ghost" href="https://urls.fr/RVzhjC" target="_blank" rel="noopener">Catalogue de l'Academy</a>
+          </div>
+        </div>
+        <div class="coords">
+          <div class="coord"><span>E-mail</span><a href="mailto:xav.lagrange@gmail.com">xav.lagrange@gmail.com</a></div>
+          <div class="coord"><span>Téléphone</span><a href="tel:+33634059400">06 34 05 94 00</a></div>
+          <div class="coord"><span>Localisation</span>Paris 19e · Permis B</div>
+          <div class="coord"><span>Réseaux</span>
+            <a href="https://www.linkedin.com/in/lagrangexavier/" target="_blank" rel="noopener">LinkedIn</a> ·
+            <a href="https://x.com/LAGRANGE_Xavier" target="_blank" rel="noopener">X</a> ·
+            <a href="https://www.youtube.com/channel/UCTy6u1CMd-d_trtSAN1Lccw" target="_blank" rel="noopener">YouTube</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <p>© <span id="year">2026</span> Xavier Lagrange — Paris</p>
+    <nav aria-label="Liens de bas de page">
+      <a href="#profil">Profil</a>
+      <a href="#experience">Expérience</a>
+      <a href="CV_xavier_lagrange.pdf" download>CV PDF</a>
+      <a href="#accueil">Haut de page</a>
+    </nav>
+  </div>
+</footer>
 
 <script>
+document.getElementById('year').textContent = new Date().getFullYear();
 
-function showTab(id) {
-
-  document.querySelectorAll('section').forEach(sec => sec.classList.remove('active'));
-
-  document.getElementById(id).classList.add('active');
-
-}
-
-const observer = new IntersectionObserver(entries => {
-
-  entries.forEach(entry => {
-
-    if (entry.isIntersecting) { entry.target.classList.add('active'); }
-
+var burger = document.getElementById('burger');
+var menu = document.getElementById('menu');
+burger.addEventListener('click', function () {
+  var open = menu.classList.toggle('open');
+  burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  burger.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+});
+menu.querySelectorAll('a').forEach(function (link) {
+  link.addEventListener('click', function () {
+    menu.classList.remove('open');
+    burger.setAttribute('aria-expanded', 'false');
   });
+});
 
-}, { threshold: 0.1 });
-
-document.querySelectorAll('section').forEach(section => observer.observe(section));
-
-for (let i = 0; i < 150; i++) {
-
-  let star = document.createElement('div');
-
-  star.className = 'star';
-
-  star.style.top = Math.random() * window.innerHeight + 'px';
-
-  star.style.left = Math.random() * window.innerWidth + 'px';
-
-  document.getElementById('stars').appendChild(star);
-
+if ('IntersectionObserver' in window) {
+  var observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
+} else {
+  document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); });
 }
-
 </script>
-
 </body>
-
 </html>
