@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xavlagrange.github.io/cv-xavier-site/sitemap.xml
